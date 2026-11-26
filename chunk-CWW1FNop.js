@@ -1,0 +1,1 @@
+import{Xt as XE}from"./chunk-IyuzAcxU.js";var o=(()=>{class r{transform(t){let e=Number(t);return isNaN(e)?`—`:e>=1e9?(e/1e9).toFixed(1)+`B`:e>=1e6?(e/1e6).toFixed(1)+`M`:e>=1e3?(e/1e3).toFixed(1)+`K`:String(e)}static ɵfac=function(e){return new(e||r)};static ɵpipe=XE({name:`formatNumber`,type:r,pure:!0})}return r})();export{o as t};
